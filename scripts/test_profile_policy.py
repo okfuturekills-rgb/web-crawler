@@ -350,6 +350,7 @@ def test_expected_public_count():
         "www_k-startup_go_kr",
         "www_kdca_go_kr",
         "www_kurly_com",
+        "www_sec_gov",
     ]
 
 

@@ -25,6 +25,7 @@ fingerprints/**
 !fingerprints/www_k-startup_go_kr/profile.json
 !fingerprints/www_kdca_go_kr/profile.json
 !fingerprints/www_kurly_com/profile.json
+!fingerprints/www_sec_gov/profile.json
 # END GENERATED: public-profiles
 
 # Python

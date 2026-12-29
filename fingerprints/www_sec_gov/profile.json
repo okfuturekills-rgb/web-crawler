@@ -1,0 +1,13 @@
+{
+  "domain": "www.sec.gov",
+  "capability": "static",
+  "fetcher_type": "Fetcher",
+  "antibot_type": "none",
+  "antibot_strategy": "none",
+  "site_type": "static",
+  "selectors": {},
+  "pagination": {},
+  "api_endpoints": [],
+  "notes": "EDGAR filing htm docs are plain static HTML. robots.txt explicitly Allow: /Archives/edgar/data. Use declared User-Agent (name + email) per SEC fair-access policy: Fetcher.get(url, impersonate=None, stealthy_headers=False, headers={\"User-Agent\": \"<org> <email>\"}). URL pattern: /Archives/edgar/data/{CIK}/{ACCESSION_NO_DASHES}/{ticker}-{YYYYMMDD}.htm",
+  "last_used": "2026-09-14"
+}
